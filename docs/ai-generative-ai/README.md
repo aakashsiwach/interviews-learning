@@ -2,6 +2,8 @@
 
 These notes capture AI engineering topics discussed alongside the interview preparation. Treat examples as design explanations unless a project implementation is explicitly confirmed.
 
+For 55 real-world production questions (RAG at scale, agents, multi-tenancy, NL-to-SQL, fine-tuning, and more), see [GenAI Production & Real-World Questions](../genai-production/README.md).
+
 ## 1. What is RAG?
 
 Retrieval-Augmented Generation retrieves relevant information from an external knowledge source and supplies it as context to an LLM. A typical flow is document ingestion, extraction, chunking, embedding, vector indexing, query embedding, retrieval, optional reranking, and grounded answer generation.

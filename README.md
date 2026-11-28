@@ -15,6 +15,7 @@ A categorized, practical interview-preparation knowledge base built from intervi
 | [Tech Lead & Engineering Leadership](docs/tech-lead/README.md) | Task management, progress tracking, reviews, Git, deployments, production incidents |
 | [Practical Coding](docs/practical-coding/README.md) | Runnable patterns and coding exercises |
 | [AI & Generative AI](docs/ai-generative-ai/README.md) | RAG, chunking, embeddings, LLM evaluation, observability, token usage |
+| [GenAI Production (Real-World)](docs/genai-production/README.md) | 55 questions: RAG at scale, agentic RAG, LLMs in production, hallucination, multi-tenancy, agents, queues, NL-to-SQL, latency, fine-tuning, memory |
 | [Python](docs/python/README.md) | Learning roadmap and Python backend topics |
 | [Healthcare](docs/healthcare/README.md) | HIPAA concepts, HL7 v2, FHIR, EHR/EMR, integration |
 
