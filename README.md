@@ -6,14 +6,17 @@ A categorized, practical interview-preparation knowledge base built from intervi
 
 | Category | Topics |
 |---|---|
-| [React.js](docs/react/README.md) | Lifecycle, components, Hooks, memoization, performance |\n| [Java](docs/java/README.md) | Sorting, arrays, strings, Java 8 Streams, core Java |
+| [React.js](docs/react/README.md) | Lifecycle, components, Hooks, memoization, performance |
+| [Java](docs/java/README.md) | Sorting, arrays, strings, Java 8 Streams, core Java |
 | [JavaScript & Node.js](docs/javascript-nodejs/README.md) | Event loop, execution order, closures, memory, garbage collection, promises |
 | [Backend & APIs](docs/backend-apis/README.md) | API performance, database optimization, SQL injection, Redis caching |
 | [SQL](docs/sql/README.md) | Second-highest salary and query patterns |
 | [Microservices & System Design](docs/system-design/README.md) | REST, service communication, load balancing, queues, caching |
 | [Tech Lead & Engineering Leadership](docs/tech-lead/README.md) | Task management, progress tracking, reviews, Git, deployments, production incidents |
 | [Practical Coding](docs/practical-coding/README.md) | Runnable patterns and coding exercises |
-| [AI & Generative AI](docs/ai-generative-ai/README.md) | RAG, chunking, embeddings, LLM evaluation, observability, token usage |\n| [Python](docs/python/README.md) | Learning roadmap and Python backend topics |\n| [Healthcare](docs/healthcare/README.md) | HIPAA concepts, HL7 v2, FHIR, EHR/EMR, integration |
+| [AI & Generative AI](docs/ai-generative-ai/README.md) | RAG, chunking, embeddings, LLM evaluation, observability, token usage |
+| [Python](docs/python/README.md) | Learning roadmap and Python backend topics |
+| [Healthcare](docs/healthcare/README.md) | HIPAA concepts, HL7 v2, FHIR, EHR/EMR, integration |
 
 ## Answer style
 
