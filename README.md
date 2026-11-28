@@ -2,6 +2,8 @@
 
 A categorized, practical interview-preparation knowledge base built from interview questions and learning discussions.
 
+> **New:** [GenAI Production & Real-World Interview Questions](https://aakashsiwach.github.io/interviews-learning/docs/genai-production/): 55 questions with answers on RAG at scale, agents, multi-tenancy, NL-to-SQL, fine-tuning, and memory.
+
 ## Contents
 
 | Category | Topics |

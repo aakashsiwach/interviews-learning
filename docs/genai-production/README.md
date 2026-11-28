@@ -2,8 +2,6 @@
 
 55 real-world production GenAI questions asked in interviews, with concise, interview-ready answers, grouped by topic.
 
-Question list source: [Ultimate GenAI Cheatsheet – Real World Production Questions](https://ultimate-genai-cheatsheet.vercel.app/21_real_world_questions.html). The answers are written for this repo.
-
 | # | Section | Questions |
 |---|---|---|
 | 1 | [RAG Pipeline at Scale](01-rag-pipeline-at-scale.md) | Q1–Q6: production RAG design, re-indexing, chunking by domain, debugging, multilingual, hybrid search |
