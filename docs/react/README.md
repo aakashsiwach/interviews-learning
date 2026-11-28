@@ -68,3 +68,35 @@ First measure the problem using browser Performance tools, React Profiler, and n
 5. Delivery: SSR/streaming where appropriate, and optimize Core Web Vitals.
 
 I would compare before-and-after measurements rather than assume an optimization helped.
+
+## 7. What is Redux?
+
+Redux is a predictable state-management library. It stores shared application state in a central store and updates that state through dispatched actions handled by reducers. It is useful when many components need to share or coordinate state.
+
+## 8. What is Redux Toolkit?
+
+Redux Toolkit (RTK) is the recommended way to write Redux logic. It reduces boilerplate and provides utilities such as `configureStore`, `createSlice`, and `createAsyncThunk`. It also includes good defaults such as Redux DevTools integration and thunk middleware.
+
+## 9. What are useSelector and useDispatch?
+
+- `useSelector()` reads selected data from the Redux store and subscribes the component to relevant store updates.
+- `useDispatch()` returns the dispatch function used to dispatch actions or thunks.
+
+```jsx
+const count = useSelector((state) => state.counter.value);
+const dispatch = useDispatch();
+
+<button onClick={() => dispatch(increment())}>Increment</button>
+```
+
+## 10. What is Redux Thunk?
+
+Thunk middleware allows action creators to return functions instead of plain action objects. A thunk can perform asynchronous work and dispatch actions before and after that work.
+
+## 11. What is Redux Saga?
+
+Redux Saga is middleware that manages side effects using generator functions. It provides effects such as `call`, `put`, `takeEvery`, and `takeLatest`. It can be useful for complex workflows, cancellation, and orchestration, but adds concepts and setup compared with thunks.
+
+## 12. Redux Thunk vs Redux Saga
+
+Thunk is usually simpler and suitable for common asynchronous requests. Saga offers richer orchestration for complex workflows, concurrency, cancellation, and long-running processes. Choose based on workflow complexity; avoid adding middleware complexity without a requirement.
